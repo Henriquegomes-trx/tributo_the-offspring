@@ -23,9 +23,11 @@ Página de tributo à banda The Offspring, desenvolvida com HTML e CSS como prá
 - Fundo com degradê e transparência com `rgba`
 - Imagens que se ajustam à largura da página
 
-## ▶️ Como abrir
+## 🌐 Demonstração do projeto
 
-Baixe o projeto e abra o arquivo `index.html` no navegador.
+Acesse o projeto publicado no GitHub Pages:
+[Tributo a banda The Offspring](https://henriquegomes-trx.github.io/tributo_the-offspring/)
+
 
 ## 👤 Autor
 
