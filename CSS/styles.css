@@ -1,0 +1,123 @@
+html {
+    font-family: Helvetica;
+    background: linear-gradient(to bottom, black, #4a0000);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    width: 100%;
+    position: relative;
+    margin: 50px auto;
+    padding: 20px 50px;
+    color: white;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+}
+
+.bold {
+    font-weight: bold;
+    color: orange;
+}
+
+/* header */
+.header {
+    text-align: center;
+}
+
+.main-title {
+    font-size: 40px;
+}
+
+.main-paragraph {
+    font-style: italic;
+    color: orange;
+}
+
+.featured-image {
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption  {
+    margin-top: 10px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* Biografia */
+.biography-container {
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px dashed rgba(255, 255, 255, 0.3);
+}
+
+/* Quotes */
+.quotes-container {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+.quotes-container blockquote {
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.quotes-container p {
+    font-style: italic;
+}
+
+/* Curiosidades */
+.curiosites-container {
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px dashed rgba(255, 255, 255, 0.3);
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+}
+
+.curiosites-container li {
+    padding-bottom: 20px
+}
+
+/* Imagem bold */
+.img-bold {
+    font-weight: bold;
+    text-align: center;
+}
+
+.moreinfo-container a {
+    font-weight: bold;
+    color: orange;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .main-title {
+        font-size: 28px;
+    }
+
+    .quotes-container blockquote {
+        font-size: 20px;
+    }
+
+    .curiosites-container li {
+        height: auto;
+        margin-bottom: 12px;
+    }
+}
